@@ -1,0 +1,27 @@
+# Environment & secrets
+config.php
+
+# Composer dependencies
+vendor/
+
+# Logs
+*.log
+error_log
+
+# OS / system files
+.DS_Store
+Thumbs.db
+
+# Cache / temp
+cache/
+tmp/
+
+# Uploads (if you add CSV uploads later)
+uploads/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Env files (if you ever switch to dotenv)
+.env
