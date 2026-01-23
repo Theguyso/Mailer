@@ -151,6 +151,6 @@ mailer/
 
 <div align="center">
 
-**Built with ❤️ using PHP & MySQL**
+**Built with ❤️ using PHP & MySQL by 4ggrx**
 
 </div>
