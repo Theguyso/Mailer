@@ -40,7 +40,7 @@ Designed for developers who want **speed, control, and simplicity** — no bloat
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/mailer.git
+git clone https://github.com/theguyso/mailer.git
 cd mailer
 ```
 
